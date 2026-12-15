@@ -1,0 +1,21 @@
+Folder foto contoh (opsional)
+=============================
+Taruh foto daun di sini dengan nama sesuai kelas. Format: .jpg, .jpeg, atau .png.
+
+Nama file yang dikenali:
+  healthy.jpg
+  bacterial_spot.jpg
+  early_blight.jpg
+  late_blight.jpg
+  leaf_mold.jpg
+  septoria_spot.jpg
+  spotted_spider_mites.jpg
+  target_spot.jpg
+  mosaic_virus.jpg
+  yellow_leaf_curl.jpg
+
+Tidak harus lengkap. Hanya foto yang ada yang dipakai.
+Jika ada isinya, aplikasi otomatis menampilkan:
+  - opsi "Foto contoh" di tab Klasifikasi
+  - foto di kartu pada tab Panduan Penyakit
+Gunakan foto dari data uji Anda sendiri, jangan dari data latih.
